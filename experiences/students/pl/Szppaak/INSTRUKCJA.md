@@ -10,9 +10,9 @@ Rok powstania: 2026
 
 Tytuł projektu: Nocna plaża – „Blisko–daleko”
 
-Adres oryginalnego projektu: https://github.com/Szppaak/OpenVR\_Molo\_s36464/tree/projekt\_s36464\_Szppaak/experiences/students/pl/szppaak Licencja kodu: GPL-3.0
+Adres oryginalnego projektu: https://github.com/Szppaak/OpenVR\_Molo\_s36464/tree/projekt\_s36464\_Szppaak/experiences/students/pl/Szppaak Licencja kodu: GPL-3.0
 
-Preferowany sposób cytowania: Szpak, A. (2026). Nocna plaża – „Blisko–daleko” \[Doświadczenie VR, wersja 0.3]. XR Living Lab, IP PAN.  https://github.com/Szppaak/OpenVR\_Molo\_s36464/tree/projekt\_s36464\_Szppaak/experiences/students/pl/szppaak Wkład własny i wcześniejsze prace: koncepcja, scena, scenariusz i teksty są moim dziełem (przy pomocy asystenta AI Claude). Kod oparty na szablonie XR Living Lab (GPL-3.0): wybór Desktop/VR, obsługa kontrolerów i stopka BIOPAC pochodzą z szablonu.
+Preferowany sposób cytowania: Szpak, A. (2026). Nocna plaża – „Blisko–daleko” \[Doświadczenie VR, wersja 0.3]. XR Living Lab, IP PAN.  https://github.com/Szppaak/OpenVR\_Molo\_s36464/tree/projekt\_s36464\_Szppaak/experiences/students/pl/Szppaak Wkład własny i wcześniejsze prace: koncepcja, scena, scenariusz i teksty są moim dziełem (przy pomocy asystenta AI Claude). Kod oparty na szablonie XR Living Lab (GPL-3.0): wybór Desktop/VR, obsługa kontrolerów i stopka BIOPAC pochodzą z szablonu.
 
 
 

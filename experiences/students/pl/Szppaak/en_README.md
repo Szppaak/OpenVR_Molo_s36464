@@ -12,9 +12,9 @@ Year: 2026
 
 Project title: Night Beach – "Near–Far"
 
-Original project address: https://github.com/Szppaak/OpenVR\_Molo\_s36464/tree/projekt\_s36464\_Szppaak/experiences/students/pl/szppaak Code license: GPL-3.0
+Original project address: https://github.com/Szppaak/OpenVR\_Molo\_s36464/tree/projekt\_s36464\_Szppaak/experiences/students/pl/Szppaak Code license: GPL-3.0
 
-Preferred citation: Szpak, A. (2026). Night Beach – "Near–Far" \[VR experience, version 0.3]. XR Living Lab, IP PAN.   https://github.com/Szppaak/OpenVR\_Molo\_s36464/tree/projekt\_s36464\_Szppaak/experiences/students/pl/szppaak Own contribution and earlier work: the concept, scene, script and texts are the author's (with help from the AI assistant Claude). The code is based on the XR Living Lab template (GPL-3.0): Desktop/VR selection, controller handling and the BIOPAC footer come from the template; changes are marked \[MOJE] in the code.
+Preferred citation: Szpak, A. (2026). Night Beach – "Near–Far" \[VR experience, version 0.3]. XR Living Lab, IP PAN.   https://github.com/Szppaak/OpenVR\_Molo\_s36464/tree/projekt\_s36464\_Szppaak/experiences/students/pl/Szppaak Own contribution and earlier work: the concept, scene, script and texts are the author's (with help from the AI assistant Claude). The code is based on the XR Living Lab template (GPL-3.0): Desktop/VR selection, controller handling and the BIOPAC footer come from the template; changes are marked \[MOJE] in the code.
 
 
 
